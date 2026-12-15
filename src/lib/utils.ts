@@ -4,7 +4,7 @@ import { siteConfig } from "@/config/site";
 const twMerge = extendTailwindMerge({
   extend: {
     theme: {
-      color: ["bg", "bg-elev", "surface", "surface-2", "fg", "muted", "line", "accent", "accent-fg"],
+      color: ["bg", "bg-elev", "surface", "surface-2", "fg", "muted", "line", "accent", "accent-fg", "brand", "brand-2", "brand-deep", "brand-fg"],
     },
   },
 });

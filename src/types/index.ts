@@ -48,5 +48,5 @@ export interface Collection {
   highlights: { title: string; text: string }[];
 }
 
-export type ThemeName = "luxury" | "minimal" | "beige" | "midnight";
+export type ThemeName = "violet" | "luxury" | "minimal" | "beige" | "midnight";
 export type ThemeMode = "light" | "dark";

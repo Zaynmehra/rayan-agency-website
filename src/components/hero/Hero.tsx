@@ -80,7 +80,7 @@ export function Hero() {
       className="brand-gradient relative isolate overflow-hidden px-3 pb-6 pt-[92px] text-fg sm:px-5 md:pt-[104px] lg:h-[100svh] lg:min-h-[760px] lg:pb-8"
     >
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
-        <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/70 to-transparent" />
+        <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-[var(--hero-shade,rgb(0_0_0/0.7))] to-transparent" />
         <div className="absolute left-[10%] top-[8%] h-[40vh] w-[40vw] rounded-full bg-brand-2/40 blur-[110px]" />
       </div>
 
@@ -182,7 +182,7 @@ export function Hero() {
               <Magnetic>
                 <Link
                   href="/collections/winter/"
-                  className="group inline-flex h-13 items-center gap-3 rounded-full bg-brand px-7 py-4 text-[11px] font-semibold uppercase tracking-[0.2em] text-brand-fg shadow-[0_12px_40px_-10px_var(--brand)] transition-transform duration-500 hover:-translate-y-0.5"
+                  className="group inline-flex h-13 items-center gap-3 rounded-full bg-white px-7 py-4 text-[11px] font-semibold uppercase tracking-[0.2em] text-brand-deep shadow-[0_14px_40px_-12px_rgb(255_255_255/0.6)] transition-transform duration-500 hover:-translate-y-0.5"
                 >
                   Explore Collection
                   <ArrowUpRight className="size-4 transition-transform duration-500 group-hover:rotate-45" aria-hidden />

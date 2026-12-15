@@ -64,14 +64,14 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   themeColor: [
-    { media: "(prefers-color-scheme: dark)", color: "#0b0b0c" },
-    { media: "(prefers-color-scheme: light)", color: "#f4f4f3" },
+    { media: "(prefers-color-scheme: dark)", color: "#0f0a1f" },
+    { media: "(prefers-color-scheme: light)", color: "#fbf9ff" },
   ],
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" data-theme="luxury" data-mode="dark" className={`${display.variable} ${heading.variable} ${sans.variable}`} suppressHydrationWarning>
+    <html lang="en" data-theme="violet" data-mode="light" className={`${display.variable} ${heading.variable} ${sans.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
       </head>

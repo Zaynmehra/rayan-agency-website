@@ -2,7 +2,7 @@
 
 A premium fashion house website for **RAYAN AGENCY**, featuring the **WINTER 2026** collection.
 
-It has a glassmorphism UI, an interactive 3D jacket showcase, scroll storytelling, four themes with light and dark modes, and an email/WhatsApp enquiry system instead of a checkout.
+It has a glassmorphism UI, an interactive 3D jacket showcase, scroll storytelling, five themes with light and dark modes (default: Violet Glow, a purple gradient on crisp white), and an email/WhatsApp enquiry system instead of a checkout.
 
 **Stack:** Next.js 16 (App Router, static export), React 19, TypeScript, Tailwind CSS v4, Motion, GSAP ScrollTrigger, Three.js, React Three Fiber and Drei, Lucide, `next/image`.
 
@@ -127,7 +127,7 @@ Replace any file in `public/images/...` with your own photograph, keeping the sa
 
 ### Themes
 
-Four themes (Luxury Dark, Minimal Light, Editorial Beige, Midnight Blue) are defined in `src/app/globals.css` under `[data-theme][data-mode]`. Each has light and dark palettes and brand colours (`--brand`, `--brand-2`, `--brand-deep`). The visitor's choice is saved in `localStorage`.
+Five themes (Violet Glow — the default purple gradient and white look — plus Luxury Dark, Minimal Light, Editorial Beige and Midnight Blue) are defined in `src/app/globals.css` under `[data-theme][data-mode]`. Each has light and dark palettes and brand colours (`--brand`, `--brand-2`, `--brand-deep`). The visitor's choice is saved in `localStorage`.
 
 ---
 

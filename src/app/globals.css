@@ -2,7 +2,6 @@
 
 @custom-variant dark (&:where([data-mode="dark"], [data-mode="dark"] *));
 
-:root,
 [data-theme="luxury"][data-mode="dark"] {
   --bg: #0b0b0c;
   --bg-elev: #121214;
@@ -123,6 +122,48 @@
   --glow: rgb(255 255 255 / 0.85);
 }
 
+:root,
+[data-theme="violet"][data-mode="light"] {
+  --bg: #fbf9ff;
+  --bg-elev: #ffffff;
+  --surface: #f3eeff;
+  --surface-2: #e9e1fe;
+  --fg: #1b1035;
+  --muted: #6b6188;
+  --line: rgb(76 29 149 / 0.11);
+  --accent: #6d28d9;
+  --accent-fg: #ffffff;
+  --stage-a: #ffffff;
+  --stage-b: #e6dcff;
+  --glow: rgb(255 255 255 / 0.9);
+}
+
+[data-theme="violet"][data-mode="dark"] {
+  --bg: #0f0a1f;
+  --bg-elev: #161029;
+  --surface: #1e1637;
+  --surface-2: #281e47;
+  --fg: #f5f1ff;
+  --muted: #a99ecb;
+  --line: rgb(196 181 253 / 0.13);
+  --accent: #c4b5fd;
+  --accent-fg: #0f0a1f;
+  --stage-a: #2c2052;
+  --stage-b: #080511;
+  --glow: rgb(196 181 253 / 0.18);
+}
+
+[data-theme="violet"] {
+  --brand: #7c3aed;
+  --brand-2: #e0aaff;
+  --brand-deep: #3b0d91;
+  --brand-fg: #ffffff;
+  --hero-end: #22094f;
+  --hero-shade: rgb(34 9 79 / 0.55);
+  --glass-dark-bg: rgb(255 255 255 / 0.09);
+  --glass-dark-border: rgb(255 255 255 / 0.28);
+}
+
 [data-theme="luxury"] {
   --brand: #ec6a1c;
   --brand-2: #ffa05a;
@@ -160,6 +201,7 @@
   --bg: #0b0b0c;
   --accent: #ffffff;
   --accent-fg: #0b0b0c;
+  color: var(--fg);
 }
 
 @theme inline {
@@ -177,6 +219,7 @@
   --font-serif: var(--font-cormorant), ui-serif, Georgia, serif;
   --color-brand: var(--brand);
   --color-brand-2: var(--brand-2);
+  --color-brand-deep: var(--brand-deep);
   --color-brand-fg: var(--brand-fg);
   --ease-luxe: cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -259,6 +302,17 @@ html.theme-transition *::after {
   }
 }
 
+[data-theme="violet"] .display :is(.italic, .italic *):not([data-on-image] *) {
+  background-image: linear-gradient(100deg, var(--brand) 10%, #c026d3 55%, var(--brand-2) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+[data-theme="violet"][data-mode="dark"] .display :is(.italic, .italic *):not([data-on-image] *) {
+  background-image: linear-gradient(100deg, #c4b5fd 10%, #f0abfc 55%, var(--brand-2) 100%);
+}
+
 @utility font-serif-accent {
   font-family: var(--font-serif);
   font-style: italic;
@@ -286,15 +340,17 @@ html.theme-transition *::after {
 }
 
 @utility glass-dark {
-  background: rgb(10 10 12 / 0.28);
+  background: var(--glass-dark-bg, rgb(10 10 12 / 0.28));
   -webkit-backdrop-filter: blur(22px) saturate(160%);
   backdrop-filter: blur(22px) saturate(160%);
-  border: 1px solid rgb(255 255 255 / 0.16);
+  border: 1px solid var(--glass-dark-border, rgb(255 255 255 / 0.16));
   box-shadow: inset 0 1px 0 0 rgb(255 255 255 / 0.12);
 }
 
 @utility brand-gradient {
-  background: radial-gradient(120% 90% at 50% -10%, var(--brand-2), var(--brand) 38%, var(--brand-deep) 78%, var(--bg) 100%);
+  background:
+    radial-gradient(60% 50% at 88% 12%, color-mix(in oklab, var(--brand-2) 55%, transparent), transparent 70%),
+    radial-gradient(120% 90% at 50% -10%, var(--brand-2), var(--brand) 38%, var(--brand-deep) 78%, var(--hero-end, var(--bg)) 100%);
 }
 
 @utility text-gradient {
