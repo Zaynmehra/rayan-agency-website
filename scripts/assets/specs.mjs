@@ -1,0 +1,32 @@
+export const garmentSpecs = {
+  "aurora-puffer-jacket": { type: "jacket", color: "#151515", puff: 0.16, channels: 8.5, sleeveChannels: 6, gloss: 0.35, sheen: 0.45, hardware: "#bdbdbd", collarHeight: 0.075, ribHem: false, pockets: true, chestPatch: true, patch: "#d9d4ca" },
+  "nordic-hooded-parka": { type: "jacket", color: "#4b4a36", length: 0.86, hood: true, fur: true, furColor: "#cfc4b2", hemWidth: 0.205, waist: 0.19, pocketHeight: 0.38, hardware: "#a88f5c", sheen: 0.8, chestPatch: true, patch: "#2c2b22" },
+  "glacier-down-jacket": { type: "jacket", color: "#ece6da", puff: 0.2, channels: 7.5, sleeveChannels: 5, gloss: 0.5, sheen: 0.4, hood: true, hardware: "#9c9488", lining: "#c9c1b3", pockets: true },
+  "summit-quilted-jacket": { type: "jacket", color: "#1b2438", puff: 0.07, channels: 14, sleeveChannels: 9, sheen: 0.55, hardware: "#c8ccd4", collarHeight: 0.05, ribCollar: false, chestPatch: true, patch: "#8b93a6" },
+  "metro-casual-jacket": { type: "jacket", color: "#3a3a3c", length: 0.6, sheen: 0.85, ribHem: true, ribCollar: true, collarHeight: 0.045, trim: "#2a2a2c", hardware: "#d4d4d4", chestPatch: true, patch: "#bdb6aa" },
+  "alpine-hooded-jacket": { type: "jacket", color: "#5a1f26", hood: true, puff: 0.1, channels: 10, sleeveChannels: 7, sheen: 0.5, gloss: 0.2, hardware: "#d0c9be", lining: "#1e1416" },
+  "polar-expedition-parka": { type: "jacket", color: "#0f0f10", length: 0.88, hood: true, fur: true, furColor: "#bdb3a4", puff: 0.12, channels: 7, sleeveChannels: 5, hemWidth: 0.205, sheen: 0.55, gloss: 0.15, pocketHeight: 0.4, hardware: "#9a9a9a" },
+  "frost-cropped-puffer": { type: "jacket", color: "#b9b6b0", length: 0.5, puff: 0.24, channels: 6.5, sleeveChannels: 4.5, gloss: 0.6, sheen: 0.35, hemWidth: 0.2, waist: 0.195, collarHeight: 0.085, hardware: "#e2e2e2", pockets: false },
+  "riviera-linen-shirt": { type: "shirt", color: "#d8c8ab", length: 0.66, shoulder: 0.2, waist: 0.178, hemWidth: 0.182, sleeveTop: 0.066, sleeveCuff: 0.046, sheen: 0.95, buttons: 7, buttonColor: "#f1ece2", pockets: false, neck: 0.07, capHeight: 0.05 },
+  "capri-camp-shirt": { type: "shirt", color: "#f2efe8", length: 0.62, shoulder: 0.2, waist: 0.182, hemWidth: 0.186, sleeveTop: 0.07, shortSleeve: true, sheen: 0.95, buttons: 6, buttonColor: "#c9bfae", pockets: false, neck: 0.07, capHeight: 0.05 },
+  "coastline-windbreaker": { type: "jacket", color: "#a9c3d6", hood: true, hoodSize: 0.125, sheen: 0.45, gloss: 0.35, ribHem: false, hardware: "#f0f0f0", lining: "#e8eef2", collarHeight: 0.04, chestPatch: true, patch: "#ffffff" },
+  "solstice-overshirt": { type: "shirt", color: "#a85a3c", length: 0.68, shoulder: 0.205, waist: 0.185, hemWidth: 0.19, sheen: 0.9, buttons: 6, buttonColor: "#3a2a20", pockets: true, pocketHeight: 0.72, neck: 0.072, capHeight: 0.052 },
+  "marina-knit-polo": { type: "polo", color: "#22304a", length: 0.6, shoulder: 0.195, waist: 0.176, hemWidth: 0.18, sleeveTop: 0.066, shortSleeve: true, sheen: 1, buttons: 3, buttonColor: "#e9e4da", neck: 0.068, capHeight: 0.05 },
+  "breeze-bomber": { type: "jacket", color: "#8d9a7e", length: 0.56, ribHem: true, ribCollar: true, collarHeight: 0.04, trim: "#5d6652", sheen: 0.6, gloss: 0.15, hardware: "#cfcfcf", chestPatch: false },
+};
+
+export const heroSpec = {
+  type: "jacket",
+  name: "RayanHeroJacket",
+  color: "#141414",
+  puff: 0.17,
+  channels: 8,
+  sleeveChannels: 6,
+  gloss: 0.4,
+  sheen: 0.42,
+  hood: true,
+  hardware: "#8d8d8f",
+  lining: "#2a2622",
+  chestPatch: true,
+  patch: "#d9d4ca",
+};
